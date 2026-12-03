@@ -8,6 +8,7 @@
 - `data/record.json`：最新数据
 - `archive/YYYY-MM-DD.json`：每个交易日收盘后的数据，存了以后不再改
 - `archive/YYYY-MM-DD.json.ots`：这份数据的 OpenTimestamps 证明（指纹写进比特币区块链）
+- `theme/`：外挂主题监测 · AI 泡沫周报（每周六更新，只帮理解市况，不触发交易）
 
 核对：下载某一天的 `.json` 和 `.ots`，一起拖到 https://opentimestamps.org 。也可以看提交历史，每天一次提交。
 
