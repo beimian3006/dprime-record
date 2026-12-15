@@ -8,7 +8,92 @@ th,td{text-align:left;padding:6px;border-bottom:1px solid var(--line);vertical-a
 .wrap{overflow-x:auto}ul{padding-left:20px}code{font:12px ui-monospace,Menlo,monospace;background:#f6f6f6;padding:1px 4px}
 .top{font-size:13px;color:var(--mute);margin-bottom:24px}.tag{display:inline-block;border:1px solid var(--ink);border-radius:3px;padding:0 6px;font-size:12px}
 .idx td:nth-child(-n+3){white-space:nowrap}
-footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--line);color:var(--mute);font-size:12px}</style></head><body><main><div class="top"><a href="../">← D′ 展示页</a> · <a href="index.html">周报目录</a></div><h1>外挂主题监测 · AI 泡沫 · 2026-12-05（TM 1.2 · 云端跑）</h1>
+footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--line);color:var(--mute);font-size:12px}</style><style id="skin">:root{--sk-bg:#F4F6F8;--sk-sf:#FFFFFF;--sk-ink:#172033;--sk-mute:#5E6B7E;--sk-rule:#E3E8EE;--sk-rule2:#EEF1F5;--sk-acc:#1E4F91;--sk-up:#1D5FA8;--sk-dn:#B5470B}
+html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Helvetica Neue",sans-serif;font-variant-numeric:tabular-nums}
+
+/* 黑色顶栏（所有页一样） */
+header.mast{background:#000;color:#fff;margin:0 0 18px}
+header.mast .in{margin:0 auto;padding:20px 28px 16px}
+header.mast h1{font-size:21px;font-weight:600;letter-spacing:.01em;margin:0;color:#fff;line-height:1.35}
+header.mast h1 span,header.mast h1 .k{color:#C8C8C8!important}
+header.mast a{color:#D0D0D0!important}header.mast a:hover{color:#fff!important}
+header.mast .sub,header.mast .k,header.mast #sub,header.mast .top{color:#BDBDBD;font-size:12.5px;margin:6px 0 0;background:none}
+header.mast .nav,header.mast .top{margin-top:10px}
+header.mast .nav a{margin-right:16px}
+body.sk-bleed{margin-top:0}
+.skin-doc .wrap{padding-top:0}.skin-doc body>main{padding-top:0}
+header.mast.sk-bleed{width:100vw;margin-left:calc(50% - 50vw)}
+header.mast.mast-app{background:#000;color:#fff;border-bottom:0;padding:7px 12px}
+header.mast.mast-app b{color:#fff}header.mast.mast-app .k{color:#BDBDBD}
+
+/* 文档类页面（复盘 / 记录 / 账户 / 因子 / 周报） */
+.skin-doc body{background:var(--sk-bg);color:var(--sk-ink);line-height:1.55}
+.skin-doc a{color:var(--sk-acc)}
+.skin-doc .k,.skin-doc .sub,.skin-doc .s{color:var(--sk-mute)}
+.skin-doc .neg,.skin-doc .sell,.skin-doc .cS{color:var(--sk-dn)}
+.skin-doc .pos,.skin-doc .buy,.skin-doc .cB{color:var(--sk-up)}
+.skin-doc h2{border:0;padding-bottom:0;font-weight:600;letter-spacing:.01em}
+.skin-doc table{border-collapse:separate;border-spacing:0;background:var(--sk-sf);border:1px solid var(--sk-rule);border-radius:8px}
+.skin-doc th,.skin-doc td{border:0;border-bottom:1px solid var(--sk-rule2)}
+.skin-doc th{background:var(--sk-sf);color:var(--sk-mute);font-weight:500;font-size:12px;border-bottom:1px solid var(--sk-rule)}
+.skin-doc tbody tr:last-child td{border-bottom:0}
+.skin-doc tr:hover td{background:#F8FAFC}
+.skin-doc .card,.skin-doc .box,.skin-doc details.oldblk,.skin-doc details.oldver{background:var(--sk-sf);border:1px solid var(--sk-rule);border-radius:8px}
+.skin-doc .note{background:#FBF7EA;border-left-color:#B8952B}
+.skin-doc nav.recnav,.skin-doc body>.wrap>nav{background:rgba(244,246,248,.95);border-bottom-color:var(--sk-rule)}
+.skin-doc nav a{color:var(--sk-ink)}
+.skin-doc details{border-color:var(--sk-rule);border-radius:8px;background:var(--sk-sf)}
+.skin-doc pre,.skin-doc code{background:var(--sk-rule2);border-radius:3px}
+.skin-doc canvas{border-radius:8px}
+.skin-doc table.ver tr.cur td{background:#EEF4FB}
+.skin-doc table.ver tr.cur .tag{background:var(--sk-ink)}
+.skin-doc .rc-tools button.on{background:var(--sk-ink);border-color:var(--sk-ink)}
+.skin-doc .rc-tools .dft{border-color:var(--sk-acc);color:var(--sk-acc)}
+.skin-doc h2.rc-sec .n{color:var(--sk-acc)}
+.skin-doc footer{border-top-color:var(--sk-rule)}
+:focus-visible{outline:2px solid var(--sk-acc);outline-offset:2px}
+
+/* 手机 */
+@media (max-width:700px){
+ header.mast .in{padding:16px 14px 12px}
+ header.mast h1{font-size:18px}
+ header.mast h1 span,header.mast h1 a{display:inline-block}
+ header.mast .nav{white-space:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+ header.mast .nav::-webkit-scrollbar{display:none}
+ .skin-doc .wrap{padding-left:14px!important;padding-right:14px!important}
+ .skin-doc table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+ .skin-doc th,.skin-doc td{padding:6px 8px}
+ .skin-doc th{position:static}
+ .skin-doc td:first-child,.skin-doc th:first-child{position:sticky;left:0;z-index:1;background:var(--sk-sf);box-shadow:1px 0 0 var(--sk-rule2)}
+ .skin-doc .card{min-width:0}
+}
+</style><script>document.documentElement.classList.add("skin-doc");</script><script>(function(){
+var D=document,R=D.documentElement;
+if(!R.classList.contains('skin-app'))R.classList.add('skin-doc');
+function go(){
+ if(D.querySelector('header.mast'))return;
+ var hd=D.querySelector('body > header');
+ if(hd){hd.classList.add('mast','mast-app');return;}
+ var h=D.querySelector('.wrap > h1:first-child, main > h1, main > .top + h1, body > h1');
+ if(!h||R.classList.contains('skin-app'))return;
+ var host=h.parentElement, box=D.createElement('header'), inn=D.createElement('div');
+ box.className='mast';inn.className='in';box.appendChild(inn);
+ var cs=getComputedStyle(host===D.body?D.body:host);
+ inn.style.maxWidth=cs.maxWidth;
+ var pl=parseFloat(cs.paddingLeft)||0; if(pl>=8){inn.style.paddingLeft=pl+'px';inn.style.paddingRight=(parseFloat(cs.paddingRight)||pl)+'px';}
+ var prev=h.previousElementSibling, take=[];
+ if(prev&&(prev.classList.contains('top')||(prev.tagName==='P'&&/^\s*←/.test(prev.textContent)))){prev.classList.add('top');take.push(prev);}
+ take.push(h);
+ var n=h.nextElementSibling;
+ while(n&&n.tagName!=='H2'&&n.tagName!=='TABLE'&&(n.classList.contains('sub')||n.id==='sub'||(n.tagName==='P'&&n.classList.contains('s'))||(n.classList.contains('nav')&&n.tagName!=='NAV'))){take.push(n);n=n.nextElementSibling;}
+ take.forEach(function(e){inn.appendChild(e);});
+ if(host===D.body||host.parentElement!==D.body){box.classList.add('sk-bleed');D.body.classList.add('sk-bleed');host.insertBefore(box,host.firstChild);}
+ else D.body.insertBefore(box,D.body.firstChild);
+}
+if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',go);else go();
+})();
+</script></head><body><main><div class="top"><a href="../">← D′ 展示页</a> · <a href="index.html">周报目录</a></div><h1>外挂主题监测 · AI 泡沫 · 2026-12-05（TM 1.2 · 云端跑）</h1>
 <blockquote>只帮理解市况，不触发任何动作。框架：明斯基五阶段 + 达利欧温度计/刺破器/救市阶梯 + 索罗斯反身性循环。判断由 DeepSeek（deepseek-flash, max）基于下方事实包给出，数字已逐个回核。</blockquote>
 <h2>一句话</h2>
 <p><b>泡沫在挤没破：甲骨文CDS创新高、英伟达挨卖，但信用利差反而收窄、大盘走平；显卡租价一周普跌是新警号。</b></p>
